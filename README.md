@@ -14,5 +14,3 @@ Página de cardápio de hambúrgueres feita com HTML, CSS e JavaScript puro, pra
 - CSS3
 - JavaScript (DOM, map, filter, reduce)
 
-## Como rodar
-Abra o arquivo `index.html` no navegador.
